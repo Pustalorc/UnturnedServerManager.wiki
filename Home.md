@@ -19,4 +19,6 @@ Once you've made sure that all those requirements are met, please run the progra
 
 * [Plugin Installer](https://github.com/persiafighter/UnturnedServerManager/wiki/Plugin-Installer)
 
+* [Update Tool](https://github.com/persiafighter/UnturnedServerManager/wiki/Update-Tool)
+
 * [Program Usage - Simplified](https://github.com/persiafighter/UnturnedServerManager/wiki/Program-Usage-(Simplified))
