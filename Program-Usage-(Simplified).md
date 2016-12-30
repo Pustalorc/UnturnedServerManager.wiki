@@ -18,6 +18,6 @@ Steps:
 
 9. Navigate through each server and their config in the middle left area.
 
-10. Repeat Steps 4-8 for any other servers selected with step 8.
+10. Repeat Steps 4-8 for any other servers selected with step 9.
 
 And now you've got an unturned server up for local play.
