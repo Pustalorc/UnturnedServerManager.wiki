@@ -9,10 +9,12 @@ Once you've made sure that all those requirements are met, please run the progra
 
 --
 
-#Index Of Items:
+#Index Of Pages:
 
 * [The Interface](https://github.com/persiafighter/UnturnedServerManager/wiki/The-Interface)
 
 * [Advanced Server Settings](https://github.com/persiafighter/UnturnedServerManager/wiki/Advanced-Server-Settings)
+
+* [Workshop Installer](https://github.com/persiafighter/UnturnedServerManager/wiki/Workshop-Installer)
 
 * [Program Usage - Simplified](https://github.com/persiafighter/UnturnedServerManager/wiki/Program-Usage-(Simplified))
