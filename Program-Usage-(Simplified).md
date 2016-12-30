@@ -4,9 +4,9 @@ Steps:
 
 2. Set your server executable path in the top right text box. (**C:\Program Files (x86)\Steam\steamapps\common\Unturned** by default)
 
-3. Select how many servers you want to start up. (4 is maximum)
+3. Select how many servers you want to start up in the top left corner. (100 is maximum)
 
-4. Select the launch options that you want for the server. (Recommended to leave all checked)
+4. Select the launch options that you want for each of the server. (Recommended to leave all checked)
 
 5. Put a name that will identify the server in local files.
 
@@ -14,6 +14,10 @@ Steps:
 
 7. Click save.
 
-8. Click "Start Server(s)"
+8. Click "Start Server".
+
+9. Navigate through each server and their config in the middle left area.
+
+10. Repeat Steps 4-8 for any other servers selected with step 8.
 
 And now you've got an unturned server up for local play.
