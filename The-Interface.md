@@ -22,7 +22,7 @@
 
 **Workshop Items** - Allows the user to install already downloaded workshop items. More information in the [corresponding section](https://github.com/persiafighter/UnturnedServerManager/wiki/Workshop-Installer)
 
-**Install Plugins** - Allows the user to install public plugins from [rocketmod's website](dev.rocketmod.net). More information in the [corresponding section](https://github.com/persiafighter/UnturnedServerManager/wiki/Plugin-Installer)
+**Install Plugins** - Allows the user to install public plugins from [rocketmod's website](https://dev.rocketmod.net/). More information in the [corresponding section](https://github.com/persiafighter/UnturnedServerManager/wiki/Plugin-Installer)
 
 #Bottom Area
 
@@ -30,4 +30,4 @@
 
 **Github (Source Code + Issues or Suggestions)** - Link to the github page.
 
-**Programmed And Designed By:** - Signature with a link to my [webpage](persiafighter.github.io)
+**Programmed And Designed By:** - Signature with a link to my [webpage](https://persiafighter.github.io/)
