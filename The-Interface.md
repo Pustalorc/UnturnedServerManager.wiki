@@ -1,17 +1,33 @@
-# The interface
+#Top Area
 
-The interface is as simple as it looks. On the top left corner you have an integer menu to select amount of servers that you want to run. Please bear in mind that a default server is ~200,000 ram, so if you have less than 1 GB free of ram, you SHOULDN'T host many servers as your players will lag and your computer will most likely overheat if you don't have proper cooling either.
+**Ammount of Servers To run** - Specifies maximum servers that are allowed to be edited and started. Maximum is 100.
 
-Moving on to the next part, on the top right you have a text box for you to put the location of the executable (bear in mind that you MUST NOT include "Unturned.exe" in the location link).
+**Executable Path** - Specifies the path to the game's executable. Example: "C:\Unturned" there's no need for "\unturned.exe" as that will just make problems.
 
-On the middle, but left hand side, we find the current selected server (by id) that you will edit.
+#Middle Area
 
-Next we have multiple buttons that allow you to go with the common launch options for a server (like -NoGraphics -BatchMode and +SecureServer or +InsecureServer), right below the common options you have the server "name", which is just the name of the folder for local and management purposes.
+###Left Hand Side
 
-To the right of all of that we have a section for the config of the server, first of all the button for advanced options. The advanced options are the commands that run on server startup. I'll talk about them on a separate section.
-Right below it is the workshop install button, I will talk about it on a separate section.
-Finally, right below the workshop button is the Plugin Install button, I will talk more about it on a separate section.
+**Editing Server By ID** - Currently selected server to edit with the rest of buttons.
 
-On the bottom left corner, but above the 2 hyperlinks, we have the button to update items related to the server, I will talk more about it on a separate section. One of the 2 hyperlinks redirects to this github page, whilst the other redirects to the Reddit post.
+**Launch Options** - VAC Secure server will enable vac when ticked, No Graphics will prevent the game from displaying any graphics, Batch Mode will make the server run with a console where you can see what's going on.
 
-And last but not least, the signature on the bottom right corner. Clicking on it will redirect to my website in github.
+**Local Folder Name** - Specifies the instance name or the local folder that will be used. Creation of said folder is not needed, but should be kept in mind that having 2 servers with the same instance name will return lots of errors, which is why I disabled that possibility.
+
+**Update Tool** - Allows the user to update unturned, rocket, the program itself and the plugin integrity file.
+
+###Right Hand Side
+ 
+**Change Server Settings** - Allows the user to change the server's advanced settings. More information in the [corresponding section](https://github.com/persiafighter/UnturnedServerManager/wiki/Advanced-Server-Settings)
+
+**Workshop Items** - Allows the user to install already downloaded workshop items. More information in the [corresponding section](https://github.com/persiafighter/UnturnedServerManager/wiki/Workshop-Installer)
+
+**Install Plugins** - Allows the user to install public plugins from [rocketmod's website](dev.rocketmod.net). More information in the [corresponding section](https://github.com/persiafighter/UnturnedServerManager/wiki/Plugin-Installer)
+
+#Bottom Area
+
+**Reddit (Public Post)** - Link to the post of this program in Reddit.
+
+**Github (Source Code + Issues or Suggestions)** - Link to the github page.
+
+**Programmed And Designed By:** - Signature with a link to my [webpage](persiafighter.github.io)
