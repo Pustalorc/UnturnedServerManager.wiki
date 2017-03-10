@@ -2,9 +2,7 @@ Steps To Run 1 Single Server:
 
 1. Run the program.
 
-2.1. Set your server executable path in the top right text box. (**C:\Program Files (x86)\Steam\steamapps\common\Unturned** by default)
-
-2.2. If you do not have unturned installed in that path, open the updater tool and click "Update Unturned" to download it into the selected path.
+2. Set your server executable path in the top right text box. (**C:\Program Files (x86)\Steam\steamapps\common\Unturned** by default) (_If you do not have unturned installed in that path, open the updater tool and click "Update Unturned" to download it into the selected path._)
 
 3. Select the launch options that you want for each of the server. (Recommended to leave all checked)
 
