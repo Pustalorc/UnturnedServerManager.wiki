@@ -5,7 +5,7 @@ Every time this tool is opened, it downloads the latest version files from githu
 
 #Unturned Update
 
-Currently disabled, it will be enabled in a future update and it will use steam's cmd to download the latest Unturned version and install it.
+Uses steamcmd to download the latest Unturned version and install it in the currently selected location.
 
 #Rocket Update
 
@@ -13,11 +13,11 @@ Downloads Rocketmod's public latest update to rocket and installs it in the serv
 
 #USM Update
 
-Opens github's page for USM.exe.
+Opens github's latest release page for USM.exe.
 
 #Plugin Integrity Update
 
-Downloads the latest Plugin data from github.
+Downloads the latest Plugin data submitted in github.
 
 #Update All
 
