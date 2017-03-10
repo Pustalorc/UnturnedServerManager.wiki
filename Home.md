@@ -3,9 +3,10 @@ Welcome to the Unturned Server Manager wiki!
 First of all, let's get the requirements (again) out of the way:
 * .Net 4.5 or later
 * Windows
-* Unturned installed
 
 Once you've made sure that all those requirements are met, please run the program.
+
+_Side note, Unturned is not a requirement anymore since you can use the update tool to download it._
 
 --
 
