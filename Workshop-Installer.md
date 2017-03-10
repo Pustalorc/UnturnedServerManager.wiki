@@ -10,7 +10,7 @@
 
 **Available Workshop Items (AWI)** - Displays any found workshop items in the WFD. Each item can be selected for later use.
 
-** Workshop Items Already Installed (WIAI)** - Displays already installed workshop items.
+**Workshop Items Already Installed (WIAI)** - Displays already installed workshop items.
 
 **Content (Items, NPCs, Recipes, etc.)** - When selected, it sets the view in the WIAI of the content folder for workshop items and also sets the location for selected AWI to be installed.
 
