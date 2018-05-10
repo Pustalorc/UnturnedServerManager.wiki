@@ -6,6 +6,8 @@ First of all, let's get the requirements (again) out of the way:
 
 Once you've made sure that all those requirements are met, please run the program.
 
+***
+
 # Index Of Pages:
 
 * [The Interface](https://github.com/persiafighter/UnturnedServerManager/wiki/The-Interface)
