@@ -1,6 +1,8 @@
 Disclaimer:
 This window will not start up unless you use the update tool to get the latest plugin integrity files and rocket installed.
 
+***
+
 # Left Hand Side
 
 **Available Plugins For Install (APFI)** - Displays currently available plugins that can be installed, allowing user to select them for later use.
