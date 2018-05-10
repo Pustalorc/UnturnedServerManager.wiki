@@ -1,4 +1,4 @@
-#Top Area
+# Top Area
 
 **Workshop Folders Directory (WFD)** - Specifies the local path where workshop items are downloaded from steam.
 
@@ -6,7 +6,7 @@
 
 **Save and exit** - Installs the selected mods and exits the menu.
 
-#Middle Area
+# Middle Area
 
 **Available Workshop Items (AWI)** - Displays any found workshop items in the WFD. Each item can be selected for later use.
 
@@ -18,7 +18,7 @@
 
 **Update All** - Updates EVERY Single Workshop Item Installed In The Server. It Doesn't Require Selecting Content Or Maps, Since It Will Update Them Respectively And Correctly.
 
-#Bottom Area
+# Bottom Area
 
 **Install Selected Items** - Copies selected items in AWI to the respective destination (content or maps).
 
