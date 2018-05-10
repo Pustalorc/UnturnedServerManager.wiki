@@ -1,12 +1,12 @@
-#Top Area
+# Top Area
 
 **Ammount of Servers To run** - Specifies maximum servers that are allowed to be edited and started. Maximum is 100.
 
 **Executable Path** - Specifies the path to the game's executable. Example: "C:\Unturned" there's no need for "\unturned.exe" as that will just make problems. _Side note, currently adding a '\' at the end will also cause problems in the current version._
 
-#Middle Area
+# Middle Area
 
-###Left Hand Side
+### Left Hand Side
 
 **Editing Server By ID** - The currently selected server to edit with the rest of buttons.
 
@@ -16,7 +16,7 @@
 
 **Update Tool** - Allows the user to update unturned, rocket, the program itself and the plugin integrity files.
 
-###Right Hand Side
+### Right Hand Side
  
 **Change Server Settings** - Allows the user to change the server's config file. More information in the [corresponding section](https://github.com/persiafighter/UnturnedServerManager/wiki/Advanced-Server-Settings).
 
@@ -24,7 +24,7 @@
 
 **Install Plugins** - Allows the user to install public plugins found in [rocketmod's website](https://dev.rocketmod.net/). More information in the [corresponding section](https://github.com/persiafighter/UnturnedServerManager/wiki/Plugin-Installer).
 
-#Bottom Area
+# Bottom Area
 
 **Reddit (Public Post)** - Link to the post of this program in Reddit.
 
