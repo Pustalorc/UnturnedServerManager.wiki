@@ -1,16 +1,14 @@
 Welcome to the Unturned Server Manager wiki!
 
 First of all, let's get the requirements (again) out of the way:
-* .Net 4.5 or later
+* .Net 4.6 or later
 * Windows
 
 Once you've made sure that all those requirements are met, please run the program.
 
-_Side note, Unturned is not a requirement anymore since you can use the update tool to download it._
-
 --
 
-#Index Of Pages:
+# Index Of Pages:
 
 * [The Interface](https://github.com/persiafighter/UnturnedServerManager/wiki/The-Interface)
 
