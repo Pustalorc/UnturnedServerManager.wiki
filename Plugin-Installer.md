@@ -1,9 +1,7 @@
 Disclaimer:
 This window will not start up unless you use the update tool to get the latest plugin integrity files and rocket installed.
 
---
-
-#Left Hand Side
+# Left Hand Side
 
 **Available Plugins For Install (APFI)** - Displays currently available plugins that can be installed, allowing user to select them for later use.
 
@@ -11,7 +9,7 @@ This window will not start up unless you use the update tool to get the latest p
 
 **Open Documentation On Selected Items** - Opens the website for the selected items in the APFI in your browser.
 
-#Right Hand Side
+# Right Hand Side
 
 **Plugins Already Installed (PAI)** - Displays currently installed plugins by their file name. Items cannot be selected here.
 
