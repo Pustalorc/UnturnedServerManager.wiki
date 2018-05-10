@@ -1,5 +1,4 @@
-Disclaimer:
-This window will not start up unless you use the update tool to get the latest plugin integrity files and rocket installed.
+**NOTE:** Plugin installer button will be disabled for servers that do not have rocket available.
 
 ***
 
